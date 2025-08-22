@@ -1,0 +1,30 @@
+body {
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+height: 100vh;
+margin: 0;
+background: radial-gradient(circle at center, #0d0d2b, #000);
+color: white;
+font-family: Arial, sans-serif;
+}
+
+
+h1 {
+margin-bottom: 10px;
+}
+
+
+canvas {
+border: 3px solid #555;
+background: #000;
+box-shadow: 0 4px 12px rgba(0,0,0,0.7);
+}
+
+
+#scoreBoard {
+margin-top: 15px;
+font-size: 20px;
+font-weight: bold;
+}
